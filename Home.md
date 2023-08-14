@@ -3,7 +3,7 @@
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAVjmM1zNuJwJF0G01ktC86bekR4EkJIrmfA&usqp=CAU)
 
 
-Um sistema que permite aos usuários "CAC" gerenciar informações de seus documentos da arma de fogo que está portando, documentos obrigatórios e ter uma organização e agilidade melhor do seus documentos na hora que for parado em uma blitz policial, assim, o policial responsável pela abordagem terá mas eficaz na sua abordagens e verificação de documentos obrigatórios que cidadão estará apresentando tais como: 
+Um sistema que permite aos usuários "CAC" gerenciar informações de seus documentos da arma de fogo que está portando, documentos obrigatórios e ter uma organização e agilidade melhor do seus documentos na hora que for parado em uma blitz policial, assim, o policial responsável pela abordagem terá mais eficaz na sua abordagens e verificação de documentos obrigatórios que cidadão estará apresentando tais como: 
 
 **Certificado de Registro (CR):** É a concessão de um certificado para que a pessoa física esteja registrada para realizar atividades de Colecionamento de armas de fogo, Tiro desportivo e Caça. A partir do momento que esta pessoa física adquire o CR ela se torna um CAC.
 
