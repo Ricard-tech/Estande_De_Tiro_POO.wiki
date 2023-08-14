@@ -1,6 +1,6 @@
 _# Aplicativo de Gerenciamento de Armas de fogo para CAC_
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Foglobo.globo.com%2Fpolitica%2Fpara-colecionadores-de-armas-atiradores-bolsonaro-nao-mudou-nada-24160428&psig=AOvVaw2-jIj9ASsaBlBUU7pt2V1c&ust=1692109322644000&source=images&cd=vfe&opi=89978449&ved=0CA4QjRxqFwoTCLDw9dit3IADFQAAAAAdAAAAABAD)
+![e](https://lens.google.com/search?ep=gisbubb&hl=pt-BR&re=df&vpw=1366&vph=621&p=AUM6UZClDhAyqVxjF4G8UxkHV3TgyazILe3JyMWaZ4jCemj8cGIJb774sYdQUlzCBcYVf9zyCd3-n4_oOM65V_m84zt8V_T2gVKnXPtZwxpmnV496kcy9cojSpeSTIEd0P_mG8Sk_jaGzGfiZWZEAwhSlhNghVBe0cKXrS44OgrkQx5qhrK2qRrOWvzRNSuNBYDVQK0P6BcKJO4wMA%3D%3D#lns=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLG51bGwsIkVrY0tKR1F4WldabFlqRTVMVGRoWW1ZdE5EUm1PQzA1WkRnMkxUSTNaVEkxTWpBMk16RmlZeElmUlRBdGFtUXlTRTQxWlRCV2MwZEZNRGhCY0VaUVRqbE1Obk14U0c1NFp3PT0iXQ==)
 
 
 Um sistema que permite aos usuários "CAC" gerenciar informações de seus documentos da arma de fogo que está portando, documentos obrigatórios e ter uma organização e agilidade melhor do seus documentos na hora que for parado em uma blitz policial, assim, o policial responsável pela abordagem terá mas eficaz na sua abordagens e verificação de documentos obrigatórios que cidadão estará apresentando tais como: 
