@@ -1,6 +1,6 @@
 _# Aplicativo de Gerenciamento de Armas de fogo para CAC_
 
-![](D:\FACULDADES_matérias\UTFPR_matérias\3° Semestre\Programação Orientada a Objetos\3° Tentativa\PROJETO\Sumario Executivo\Home\atirador-esportivo-660x371.jpg)
+![D:\FACULDADES_matérias\UTFPR_matérias\3° Semestre\Programação Orientada a Objetos\3° Tentativa\PROJETO\Sumario Executivo\Home\atirador-esportivo-660x371.jpg]
 
 
 Um sistema que permite aos usuários "CAC" gerenciar informações de seus documentos da arma de fogo que está portando, documentos obrigatórios e ter uma organização e agilidade melhor do seus documentos na hora que for parado em uma blitz policial, assim, o policial responsável pela abordagem terá mas eficaz na sua abordagens e verificação de documentos obrigatórios que cidadão estará apresentando tais como: 
