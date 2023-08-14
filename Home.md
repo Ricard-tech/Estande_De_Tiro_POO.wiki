@@ -1,9 +1,6 @@
 **Aplicativo de Gerenciamento de Armas de fogo para CAC**
 
-![](https://brasilsiteseaplicativos.com.br/images/Service4.png)
-
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAVjmM1zNuJwJF0G01ktC86bekR4EkJIrmfA&usqp=CAU)
-
 
 
 Um sistema que permite aos usuários "CAC" gerenciar informações de seus documentos da arma de fogo que está portando, documentos obrigatórios e ter uma organização e agilidade melhor do seus documentos na hora que for parado em uma blitz policial, assim, o policial responsável pela abordagem terá mas eficaz na sua abordagens e verificação de documentos obrigatórios que cidadão estará apresentando tais como: 
