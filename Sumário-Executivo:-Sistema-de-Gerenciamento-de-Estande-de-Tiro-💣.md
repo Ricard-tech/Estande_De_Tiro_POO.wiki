@@ -16,7 +16,7 @@ O principal objetivo deste projeto é desenvolver um sistema integrado para a ge
 
 **Financeiro e Faturamento:** Integrar um sistema de gestão financeira que permita a cobrança de taxas de associação, reservas de sessões e serviços adicionais.
 
-**Relatórios e Análises: **Incluir recursos analíticos para avaliar o desempenho do clube, o uso de instalações, tendências de participação e receita.
+**Relatórios e Análises:** Incluir recursos analíticos para avaliar o desempenho do clube, o uso de instalações, tendências de participação e receita.
 
 **Interface de Usuário Amigável:** Desenvolver uma interface amigável que atenda às necessidades de sócios, instrutores e gestores, promovendo uma experiência positiva para todos.
 
