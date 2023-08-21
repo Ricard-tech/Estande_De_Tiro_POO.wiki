@@ -1,6 +1,8 @@
 # **Introdução**
 
-A principal ideia de um clube de tiro é realmente propagar a prática de tiro como um esporte, que pode ser praticado por qualquer um que esteja dentro dos devidos parâmetros perante a lei e esteja interessado na prática de maneira responsável e ética. Os clubes de tiro são “escolas” ou academias, nas quais são desenvolvidos métodos, exercícios e práticas para o aperfeiçoamento de profissionais e praticantes do esporte. Um clube de tiro é um ambiente ótimo para desenvolver reflexos, habilidades analíticas, olhar critico, desenvolvimento físico e também ótimas amizades, podendo construir relacionamentos com quem também tem paixão pelo esporte. Todo Clube de tiro tem como objetivo proporcionar a prática segura e legal do esporte de tiro, até a formação responsável de cidadãos ou profissionais aptos e conscientes no uso e manuseio de armas de fogo.
+A principal ideia de um clube de tiro é realmente propagar a prática de tiro como um esporte, que pode ser praticado por qualquer um que esteja dentro dos devidos parâmetros perante a lei e esteja interessado na prática de maneira responsável e ética. Os clubes de tiro são “escolas” ou academias, nas quais são desenvolvidos métodos, exercícios e práticas para o aperfeiçoamento de profissionais e praticantes do esporte. 
+
+Um clube de tiro é um ambiente ótimo para desenvolver reflexos, habilidades analíticas, olhar critico, desenvolvimento físico e também ótimas amizades, podendo construir relacionamentos com quem também tem paixão pelo esporte. Todo Clube de tiro tem como objetivo proporcionar a prática segura e legal do esporte de tiro, até a formação responsável de cidadãos ou profissionais aptos e conscientes no uso e manuseio de armas de fogo.
 
 # **Objetivo**
 
