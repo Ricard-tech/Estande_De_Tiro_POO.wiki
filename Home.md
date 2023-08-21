@@ -2,7 +2,6 @@
 
 ![Clube de Tiro .40 - https://clubeponto40.com.br/2016/05/26/tudo-sobre-clube-de-tiro/](https://clubeponto40.com.br/wp-content/uploads/2016/05/clube.jpg)
 
-
 Um sistema que permite aos usuários "CAC" gerenciar informações de seus documentos da arma de fogo que está portando, documentos obrigatórios e ter uma organização e agilidade melhor do seus documentos na hora que for parado em uma blitz policial, assim, o policial responsável pela abordagem terá mais eficaz na sua abordagens e verificação de documentos obrigatórios que cidadão estará apresentando tais como: 
 
 **Certificado de Registro (CR):** É a concessão de um certificado para que a pessoa física esteja registrada para realizar atividades de Colecionamento de armas de fogo, Tiro desportivo e Caça. A partir do momento que esta pessoa física adquire o CR ela se torna um CAC.
