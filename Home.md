@@ -1,4 +1,4 @@
-# # **Sistema de Gerenciamento de Clubes de Tiro**
+# **Sistema de Gerenciamento de Clubes de Tiro**
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAVjmM1zNuJwJF0G01ktC86bekR4EkJIrmfA&usqp=CAU)
 
