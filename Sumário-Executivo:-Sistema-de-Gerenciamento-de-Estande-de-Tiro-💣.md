@@ -24,8 +24,6 @@ O principal objetivo deste projeto é desenvolver um sistema integrado para a ge
 
 **Segurança e Conformidade:** Garantir que o sistema cumpra todas as regulamentações de segurança e conformidade relacionadas a clubes de tiro.
 
-Ao final do projeto, espera-se que seja entregue um sistema completo e funcional que aprimore a gestão e as operações do Clube de Tiro, garantindo segurança, eficiência e uma experiência positiva para seus membros e colaboradores. Esse sistema poderá servir como modelo para clubes de tiro similares em busca de modernização e automação de suas operações.
-
 # **Funcionalidades Principais**
 
 Desenvolver um sistema integrado para a gestão eficiente de um Clube de Tiro, abrangendo diversas funcionalidades cruciais, tais como:
