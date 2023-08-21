@@ -200,7 +200,9 @@ Testes Finais, Documentação e Preparação para Entrega:
 * Validação e feedback final.
 * Atribuição de notas.
 
+# **Conclusão**
 
+Ao concluir este projeto dedicado ao desenvolvimento de um sistema integrado para um Clube de Tiro, é evidente que o valor transcende o ambiente acadêmico. Este projeto ofereceu uma oportunidade única de simular desafios reais encontrados no mercado de trabalho em desenvolvimento de software, preparando-nos para os complexos cenários que podemos enfrentar como futuros profissionais da área
 
 
 
