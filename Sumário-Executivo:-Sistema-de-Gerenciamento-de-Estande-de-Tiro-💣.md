@@ -128,68 +128,69 @@ O projeto visa criar uma solução completa que atenda às demandas específicas
 
 **Número de Sprints: 8 sprints de 2 semanas cada**
 
-**Sprint 1 (14/08/2023 - 27/08/2023)**
+# **Sprint 1 (14/08/2023 - 27/08/2023)**
 
-1. Planejamento e Design Inicial:
+Planejamento e Design Inicial:
 
 * Definição da arquitetura do sistema.
 * Escolha das tecnologias e ferramentas.
 * Criação do design básico das interfaces.
 
-1. Sprint 2 (28/08/2023 - 10/09/2023)
+# **Sprint 2 (28/08/2023 - 10/09/2023)**
 
-**Desenvolvimento do Módulo de Cadastro:**
+Desenvolvimento do Módulo de Cadastro:
 
 * Cadastro de produtos.
 * Cadastro de fornecedores.
 * Cadastro de categorias de produtos.
-* Sprint 3 (11/09/2023 - 24/09/2023)
 
-**Desenvolvimento do Módulo de Estoque:**
+# **Sprint 3 (11/09/2023 - 24/09/2023)**
+
+Desenvolvimento do Módulo de Estoque:
 
 * Entrada de produtos no estoque.
 * Saída de produtos do estoque.
 * Relatórios de produtos em estoque.
 
-1. Sprint 4 (25/09/2023 - 08/10/2023)**
+# ** Sprint 4 (25/09/2023 - 08/10/2023)****
 
-**Desenvolvimento do Módulo de Vendas:**
+Desenvolvimento do Módulo de Vendas:
 
 * Registro de vendas.
 * Emissão de nota fiscal.
 * Relatórios de vendas.
 
-1. Sprint 5 (09/10/2023 - 22/10/2023)
+# **Sprint 5 (09/10/2023 - 22/10/2023)**
 
-**Integração entre Módulos e Testes:**
+Integração entre Módulos e Testes:
 
 * Integração entre os módulos de cadastro, estoque e vendas.
 * Testes de integração.
 * Correções de bugs identificados.
 
-1. Sprint 6 (23/10/2023 - 05/11/2023)
+# **Sprint 6 (23/10/2023 - 05/11/2023)**
 
-**Desenvolvimento de Funcionalidades Adicionais:**
+Desenvolvimento de Funcionalidades Adicionais:
 
 * Implementação de descontos/promoções nas vendas.
 * Alertas de estoque baixo.
 * Histórico de transações de um produto.
 
-1. Sprint 7 (06/11/2023 - 19/11/2023)
+# **Sprint 7 (06/11/2023 - 19/11/2023)**
 
 * Refinamento e Otimização:
 * Melhorias na interface do usuário.
 * Otimização de desempenho.
 * Implementação de feedback recebido.
 
-1. Sprint 8 (20/11/2023 - 03/12/2023)
+# **Sprint 8 (20/11/2023 - 03/12/2023)**
 
 * Testes Finais, Documentação e Preparação para Entrega:
 * Testes finais em todo o sistema.
 * Elaboração da documentação final.
 * Preparação para a apresentação e entrega do projeto.
 
-1. Entrega Final e Validação (04/12/2023 - 07/12/2023):
+# **Entrega Final e Validação (04/12/2023 - 07/12/2023):**
 
 * Apresentação do projeto.
 * Validação e feedback final.
