@@ -80,7 +80,7 @@ Desenvolver um sistema integrado para a gestão eficiente de um Clube de Tiro, a
 
 O projeto visa criar uma solução completa que atenda às demandas específicas do Clube de Tiro, proporcionando uma gestão eficiente e simplificada de todas as operações, desde o controle de estoque até a satisfação dos clientes.
 
-**# Metodologia Ágil para Desenvolvimento do Projeto**
+# **Metodologia Ágil para Desenvolvimento do Projeto**
 
 **Planejamento Inicial:**
 
@@ -122,7 +122,7 @@ O projeto visa criar uma solução completa que atenda às demandas específicas
 
 * Incentivo à participação ativa dos usuários para testar e fornecer feedback sobre o sistema em desenvolvimento.
 
-**# Cronograma Proposto**
+# **Cronograma Proposto**
 
 **Duração Total do Projeto: 17 semanas (aproximadamente 4 meses)**
 
