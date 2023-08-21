@@ -180,14 +180,16 @@ Desenvolvimento de Funcionalidades Adicionais:
 
 # **Sprint 7 (06/11/2023 - 19/11/2023)**
 
-* Refinamento e Otimização:
+Refinamento e Otimização:
+
 * Melhorias na interface do usuário.
 * Otimização de desempenho.
 * Implementação de feedback recebido.
 
 # **Sprint 8 (20/11/2023 - 03/12/2023)**
 
-* Testes Finais, Documentação e Preparação para Entrega:
+Testes Finais, Documentação e Preparação para Entrega:
+
 * Testes finais em todo o sistema.
 * Elaboração da documentação final.
 * Preparação para a apresentação e entrega do projeto.
