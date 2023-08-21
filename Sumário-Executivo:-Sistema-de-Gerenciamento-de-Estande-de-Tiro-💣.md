@@ -152,7 +152,7 @@ Desenvolvimento do Módulo de Estoque:
 * Saída de produtos do estoque.
 * Relatórios de produtos em estoque.
 
-# ** Sprint 4 (25/09/2023 - 08/10/2023)****
+# **Sprint 4 (25/09/2023 - 08/10/2023)**
 
 Desenvolvimento do Módulo de Vendas:
 
