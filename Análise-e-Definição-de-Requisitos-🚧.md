@@ -1,5 +1,5 @@
 ****
-A análise é uma etapa crucial no desenvolvimento do "Sistema Integrado de Gestão de Vendas e Estoque para Autopeças". Durante essa fase, o escopo e os requisitos do projeto são claramente definidos para garantir que todas as necessidades sejam atendidas. Aqui estão alguns dos principais artefatos e resultados que podem ser derivados durante a análise:
+AA análise é uma etapa crucial no desenvolvimento do 'Sistema Integrado de Gestão para um Estande de Tiro'. Durante essa fase, o escopo e os requisitos do projeto são claramente definidos para garantir que todas as necessidades sejam atendidas. Aqui estão alguns dos principais artefatos e resultados que podem ser derivados durante a análise:
 ***
 
 ## **📌 Lista de Requisitos**
