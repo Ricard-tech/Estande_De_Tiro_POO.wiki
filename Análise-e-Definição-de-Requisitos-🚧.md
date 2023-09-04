@@ -18,12 +18,12 @@ Este é um documento que enumera todos os requisitos do sistema. Para que o proj
 ***
 ## **📌 Diagrama de Casos de Uso**
 
-Este diagrama representa as interações do usuário com o sistema. Ele descreve as ações que o usuário pode realizar e como o sistema responde. Por exemplo, um caso de uso para nosso sistema poderia ser: **"O atirador agenda uma sessão de tiro"**.
+Este diagrama represente as interações entre os atores (atiradores, instrutores, administradores, etc.) e o sistema de gestão do estande de tiro.
 ***
 
 ## **📌 Protótipo de Tela**
 
-Uma representação visual da interface do usuário. Ele fornece uma visão de como as diferentes telas do sistema serão organizadas e quais elementos serão exibidos. Para o nosso sistema, um protótipo de tela pode mostrar a interface de agendamento de sessões de tiro, com opções para selecionar datas e horários disponíveis, tipos de sessões e efetuar reservas.
+Uma representação visual da interface do usuário. Pode usar ferramentas como Adobe XD, Figma ou até mesmo papel e lápis para criar protótipos de tela que mostrem como os atiradores e instrutores irão interagir com o sistema para agendar sessões de tiro, registrar informações e gerenciar recursos.
 
 ***
 ## **📌 Diagrama de Classes**
@@ -59,27 +59,25 @@ O Diagrama de Classes é uma representação visual das classes em um sistema e 
 ***
 
 ## **📌 Diagrama de Atividades**
-
-O Diagrama de Atividades é semelhante a um fluxograma e é usado para representar o fluxo de atividades ou operações em um sistema. Ele pode mostrar a sequência de atividades, decisões, início e fim de um processo e como as atividades se inter-relacionam. É útil para representar o fluxo de trabalho ou o processo de negócios.
+Este diagrama é semelhante a um fluxograma e é usado para representar o fluxo de atividades ou operações em um sistema. Isso pode incluir o processo de agendamento de uma sessão de tiro, a lógica de registro de atiradores e o gerenciamento de recursos.
 
 ***
 
 ## **📌 Diagrama de Sequência**
 
-Este diagrama mostra a interação entre objetos em uma sequência temporal. Ele representa como os objetos se comunicam e em que ordem. É útil para visualizar o fluxo de mensagens e a ordem das operações em cenários específicos.
+Este diagrama mostra a interação entre objetos ou classes em cenários específicos do sistema, como o processo de um atirador agendar uma sessão de tiro.
 
 ***
 
 ## **📌 Diagrama de Comunicação (anteriormente conhecido como Diagrama de Colaboração)**
 
-Este diagrama também mostra a interação entre objetos, mas se concentra mais nas relações e links entre os objetos do que na sequência temporal das mensagens.
+Este diagrama também mostra a interação entre objetos, pode usá-lo para representar a colaboração entre as classes e objetos durante o uso do sistema de gestão do estande de tiro.
 
 ***
 
 ## **📌 Diagrama de Estados**
 
-Representa os estados de um objeto e as transições entre esses estados. É útil para modelar o ciclo de vida de um objeto.
-
+Modelar o comportamento de elementos como sessões de tiro e munição como máquinas de estados pode ser útil.
 ***
 
 ## **📌 Diagrama de Componentes**
