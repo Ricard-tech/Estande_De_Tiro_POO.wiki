@@ -76,7 +76,7 @@ O sistema proposto visa otimizar o processo de gerenciamento de um estande de ti
 🔵 **RNF08:** O sistema deve oferecer APIs para integração com outros sistemas ou plataformas relevantes para o funcionamento do estande de tiro, como sistemas de controle de acesso ou de gestão de instalações.
 
 ***
-### **4️⃣** Conclusão
+## **4️⃣** Conclusão
 
 Este documento de requisitos agora serve como base para o desenvolvimento do "Sistema de Gestão para um Estande de Tiro". Ele fornece uma visão clara das funcionalidades esperadas e dos padrões de qualidade que o sistema deve atender para garantir a operação eficiente e segura do estande de tiro.
 
