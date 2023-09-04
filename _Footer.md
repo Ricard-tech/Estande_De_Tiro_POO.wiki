@@ -1,1 +1,1 @@
-"Aqui, somos mais do que atletas, somos amigos, companheiros e uma família comprometida com o sucesso e a união."
+“MAIS QUE UM CLUBE ESPORTIVO, BUSCAMOS TAMBÉM A UNIÃO, AMIZADE E SUCESSO, PARA JUNTOS FORMARMOS UMA FAMÍLIA”
