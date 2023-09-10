@@ -81,7 +81,7 @@ O sistema proposto visa otimizar o processo de gerenciamento de um estande de ti
 🔵 RNF06: Os dados sensíveis, como informações de pagamento para reservas de sessões de tiro, devem ser criptografados para proteger a privacidade e a segurança dos clientes.
 ```
 ### **3.4 Integração**
-````
+```
 🔵 RNF07: O sistema deve permitir integração com sistemas de pagamento online para facilitar o processamento de pagamentos das reservas de sessões de tiro.
 
 🔵 RNF08: O sistema deve oferecer APIs para integração com outros sistemas ou plataformas relevantes para o funcionamento do estande de tiro, como sistemas de controle de acesso ou de gestão de instalações.
