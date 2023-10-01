@@ -2,6 +2,7 @@
 
 
 ## 1. Armas de Fogo de Mão:
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.spycenter.es%2Fproducto%2Fpistola-cz-shadow-2%2F&psig=AOvVaw1AS618hrIai_vdncSBh2LW&ust=1696267504490000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCLjy_oiv1YEDFQAAAAAdAAAAABAX)
 * **Pistolas:** diversas marcas e modelos de pistolas.
 * **Revólveres:** diferentes revólveres, calibres e capacidades de tambor.
 
