@@ -1,4 +1,4 @@
-# **Sistema de Gerenciamento de Estande de Tiro 🎯🔫**
+# **Sistema de Gerenciamento de Estande de Tiro 🎯**
 
 ![](https://clubeponto40.com.br/wp-content/uploads/2016/05/clube.jpg)
 
