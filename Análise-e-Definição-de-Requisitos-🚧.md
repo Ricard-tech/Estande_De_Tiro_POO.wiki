@@ -42,7 +42,7 @@ O Diagrama de Classes é uma representação visual das classes em um sistema e 
 
 🔺 Métodos: AgendarTreinamento().
 
-🔴 Classe EstandeDeTiro:
+🔴 Classe SessaoDeTiro:
 
 🔺 Propriedades: Data (datetime), Tipo (string), VagasDisponiveis (int).
 
