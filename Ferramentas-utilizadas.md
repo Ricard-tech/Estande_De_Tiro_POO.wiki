@@ -1,1 +1,1 @@
-Diagrama UML:https://github.com/Ricard-tech/Estande_De_Tiro_POO/tree/main/Projeto
+Diagrama UML: https://github.com/Ricard-tech/Estande_De_Tiro_POO/tree/main/Diagrama
